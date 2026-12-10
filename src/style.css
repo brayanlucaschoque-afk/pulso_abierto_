@@ -1,0 +1,70 @@
+/* Estilos sencillos para Pulso Abierto */
+* { box-sizing: border-box; }
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  color: #222;
+  margin: 0;
+  line-height: 1.5;
+}
+.shell { width: 95%; max-width: 900px; margin: 0 auto; }
+.site-header, .site-footer { background: #ddd; padding: 12px 0; }
+.header-inner, .footer-inner { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.brand { font-weight: bold; }
+.brand-mark { margin-right: 8px; }
+.header-caption, .eyebrow, .kicker { font-size: 12px; }
+.hero { padding: 25px 0 15px; }
+.hero h1 { font-size: 30px; margin: 10px 0; }
+.lead { margin: 8px 0 20px; }
+.dashboard { background: white; border: 1px solid #aaa; padding: 18px; }
+.panel-heading h2 { margin: 5px 0; font-size: 23px; }
+.currency-tag, .hint, .timestamp { font-size: 13px; color: #555; }
+.controls { padding: 15px 0; }
+.control-label { display: block; font-weight: bold; margin-bottom: 5px; }
+.hint { margin: 4px 0 10px; }
+button {
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  padding: 10px 14px;
+  background: #e8e8e8;
+  color: #111;
+  border: 1px solid #777;
+  border-radius: 2px;
+  cursor: pointer;
+  min-height: 44px;
+}
+button:hover { background: #d4d4d4; }
+button:disabled { opacity: .6; cursor: wait; }
+button:focus-visible, a:focus-visible { outline: 3px solid #005fcc; outline-offset: 2px; }
+.status { padding: 10px; margin: 12px 0; border: 1px solid #aaa; background: #eee; }
+.status-loading { background: #fff3ce; }
+.status-success { background: #e3f5e3; }
+.status-empty { background: #eee; }
+.status-error { background: #ffe1e1; }
+.results-heading { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+.results-heading h3 { font-size: 19px; }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.coin-card { border: 1px solid #aaa; background: #fafafa; padding: 12px; min-width: 0; }
+.coin-top { display: flex; gap: 8px; align-items: center; }
+.coin-icon { font-weight: bold; font-size: 20px; }
+.coin-name { font-weight: bold; }
+.coin-symbol, .price-label { font-size: 12px; color: #555; }
+.price-label { margin: 15px 0 5px; }
+.price { font-size: 23px; font-weight: bold; overflow-wrap: anywhere; }
+.price small { font-size: 13px; font-weight: normal; }
+.empty-visual { grid-column: 1 / -1; border: 1px dashed #aaa; padding: 20px; }
+.empty-visual span { display: none; }
+.retry { margin-top: 12px; }
+.retry[hidden] { display: none; }
+.footnote { font-size: 12px; color: #555; margin: 18px 0 35px; }
+.site-footer { font-size: 13px; }
+@media (max-width: 650px) {
+  .cards { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 26px; }
+  .dashboard { padding: 12px; }
+}
+.controls label { display:block; font-weight:bold; margin-top:8px; }
+.controls input, .controls select { display:block; width:100%; max-width:360px; padding:8px; font:inherit; border:1px solid #777; background:white; color:#222; }
+input:focus-visible, select:focus-visible { outline:3px solid #005fcc; outline-offset:2px; }
+.controls [role=alert] { color:#8b0000; margin:4px 0; }
+.detail { margin-top:24px; }
